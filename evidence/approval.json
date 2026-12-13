@@ -1,0 +1,26 @@
+{
+  "decision": "GO",
+  "selection": {
+    "winner": "xgboost",
+    "criterion": "maximum validation F1",
+    "source": "d801e304e8319686c8da2eaca426c6479bfbf3c8408283478b1e403a97cb048f",
+    "train": 26048,
+    "validation": 6513,
+    "features": [
+      "age",
+      "workclass",
+      "fnlwgt",
+      "education",
+      "education-num",
+      "marital-status",
+      "occupation",
+      "relationship",
+      "race",
+      "sex",
+      "capital-gain",
+      "capital-loss",
+      "hours-per-week",
+      "native-country"
+    ]
+  }
+}

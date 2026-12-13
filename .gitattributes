@@ -1,0 +1,4 @@
+*.py text eol=lf
+requirements.txt text eol=lf
+*.joblib binary
+*.mp4 binary

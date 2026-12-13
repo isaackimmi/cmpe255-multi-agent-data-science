@@ -1,0 +1,57 @@
+{
+  "rows": 26048,
+  "class_counts": {
+    "0": 19775,
+    "1": 6273
+  },
+  "positive_rate": 0.24082463144963145,
+  "missing_counts": {
+    "age": 0,
+    "workclass": 1473,
+    "fnlwgt": 0,
+    "education": 0,
+    "education-num": 0,
+    "marital-status": 0,
+    "occupation": 1479,
+    "relationship": 0,
+    "race": 0,
+    "sex": 0,
+    "capital-gain": 0,
+    "capital-loss": 0,
+    "hours-per-week": 0,
+    "native-country": 458,
+    "income": 0
+  },
+  "hours_groups": {
+    "1\u201329": {
+      "rows": 3268,
+      "positive_rows": 214,
+      "positive_rate": 0.06548347613219094
+    },
+    "30\u201339": {
+      "rows": 2917,
+      "positive_rows": 368,
+      "positive_rate": 0.12615701062735687
+    },
+    "40": {
+      "rows": 12201,
+      "positive_rows": 2627,
+      "positive_rate": 0.21531022047373166
+    },
+    "41\u201349": {
+      "rows": 2472,
+      "positive_rows": 837,
+      "positive_rate": 0.33859223300970875
+    },
+    "50\u201359": {
+      "rows": 3080,
+      "positive_rows": 1379,
+      "positive_rate": 0.44772727272727275
+    },
+    "60\u201399": {
+      "rows": 2110,
+      "positive_rows": 848,
+      "positive_rate": 0.4018957345971564
+    }
+  }
+}
