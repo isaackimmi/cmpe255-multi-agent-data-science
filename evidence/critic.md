@@ -17,3 +17,7 @@ Seven validation rows matched training rows on all 14 predictors when missing va
 ## Limits
 
 Matching predictors do not establish identity. The split cannot guarantee that people or households are independent. One validation split supports the model choice but leaves uncertainty about the size of its advantage. Results are unweighted, include race and sex as predictors and do not establish fairness or suitability for present-day decisions.
+
+## Replay approval
+
+**GO for replay.** After removal of the unused dependency, a fresh independent review reproduced the stratified split and validation scores. The development predictions matched the original files byte for byte. Only the source fingerprint changed in the [selection record](../results/selection.json). The [approval](approval.json) now covers that fingerprint.
