@@ -4,7 +4,7 @@ CMPE 255 · Isaac Kim · Fall 2026
 
 A classifier that always predicts income at or below $50,000 gets **76.38% accuracy** on UCI Adult while missing every higher earner. Can a team of agents improve on that baseline and show how it kept the test data out of model selection?
 
-**[Watch or download the 2:56 walkthrough](https://raw.githubusercontent.com/isaackimmi/cmpe255-multi-agent-data-science/main/video/walkthrough.mp4)** (MP4, synthetic narration) · [Transcript](video/transcript.md) · [Agent handoffs](evidence/handoffs.md) · [Final report](evidence/report.md)
+[Agent handoffs](evidence/handoffs.md) · [Final report](evidence/report.md)
 
 ## Official holdout
 
