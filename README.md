@@ -2,6 +2,8 @@
 
 CMPE 255 · Isaac Kim · Fall 2026
 
+**[Watch the Adult Income project walkthrough on YouTube](https://youtu.be/RS1RC1UffWM)**
+
 A classifier that always predicts income at or below $50,000 gets **76.38% accuracy** on UCI Adult while missing every higher earner. Can a team of agents improve on that baseline and show how it kept the test data out of model selection?
 
 [Agent handoffs](evidence/handoffs.md) · [Final report](evidence/report.md)
